@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/solve-equation",
+      "destination": "/api/solve-equation.js"
+    }
+  ]
+}
